@@ -1,0 +1,14 @@
+{
+  "name": "ts-rate-limiter",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript Token Bucket & Sliding Window rate limiter",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
